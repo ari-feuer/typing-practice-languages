@@ -1,6 +1,33 @@
 {
   "languages" : [
     {
+      "bytes" : 10743,
+      "file" : "af.json",
+      "id" : "af",
+      "name" : "Afrikaans",
+      "nativeName" : "Afrikaans",
+      "summary" : "230 words, 28 sentences, 8 pages and 13 lessons. ABC keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 16736,
+      "file" : "sq.json",
+      "id" : "sq",
+      "name" : "Albanian",
+      "nativeName" : "Shqip",
+      "summary" : "247 words, 28 sentences, 8 pages and 13 lessons. Albanian keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 15605,
+      "file" : "ar.json",
+      "id" : "ar",
+      "name" : "Arabic",
+      "nativeName" : "العربية",
+      "summary" : "242 words, 28 sentences, 8 pages and 13 lessons. Arabic keyboard.",
+      "version" : 1
+    },
+    {
       "bytes" : 15552,
       "file" : "arc.json",
       "id" : "arc",
@@ -10,12 +37,435 @@
       "version" : 1
     },
     {
+      "bytes" : 16501,
+      "file" : "hy.json",
+      "id" : "hy",
+      "name" : "Armenian",
+      "nativeName" : "Հայերեն",
+      "summary" : "234 words, 28 sentences, 8 pages and 13 lessons. Armenian – HM QWERTY keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 16274,
+      "file" : "az.json",
+      "id" : "az",
+      "name" : "Azerbaijani",
+      "nativeName" : "Azərbaycanca",
+      "summary" : "221 words, 28 sentences, 8 pages and 13 lessons. Azeri keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 17086,
+      "file" : "be.json",
+      "id" : "be",
+      "name" : "Belarusian",
+      "nativeName" : "Беларуская",
+      "summary" : "241 words, 28 sentences, 8 pages and 13 lessons. Belarusian keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 17295,
+      "file" : "bg.json",
+      "id" : "bg",
+      "name" : "Bulgarian",
+      "nativeName" : "Български",
+      "summary" : "235 words, 28 sentences, 8 pages and 13 lessons. Bulgarian keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11603,
+      "file" : "ca.json",
+      "id" : "ca",
+      "name" : "Catalan",
+      "nativeName" : "Català",
+      "summary" : "240 words, 28 sentences, 8 pages and 13 lessons. Spanish keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11483,
+      "file" : "hr.json",
+      "id" : "hr",
+      "name" : "Croatian",
+      "nativeName" : "Hrvatski",
+      "summary" : "250 words, 28 sentences, 8 pages and 13 lessons. Croatian keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 12011,
+      "file" : "cs.json",
+      "id" : "cs",
+      "name" : "Czech",
+      "nativeName" : "Čeština",
+      "summary" : "250 words, 28 sentences, 8 pages and 13 lessons. Czech keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11587,
+      "file" : "da.json",
+      "id" : "da",
+      "name" : "Danish",
+      "nativeName" : "Dansk",
+      "summary" : "247 words, 29 sentences, 8 pages and 13 lessons. Danish keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11129,
+      "file" : "nl.json",
+      "id" : "nl",
+      "name" : "Dutch",
+      "nativeName" : "Nederlands",
+      "summary" : "240 words, 28 sentences, 8 pages and 13 lessons. Dutch keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11571,
+      "file" : "et.json",
+      "id" : "et",
+      "name" : "Estonian",
+      "nativeName" : "Eesti",
+      "summary" : "240 words, 28 sentences, 8 pages and 13 lessons. Estonian keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11643,
+      "file" : "tl.json",
+      "id" : "tl",
+      "name" : "Filipino",
+      "nativeName" : "Filipino",
+      "summary" : "248 words, 27 sentences, 8 pages and 13 lessons. ABC keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11973,
+      "file" : "fi.json",
+      "id" : "fi",
+      "name" : "Finnish",
+      "nativeName" : "Suomi",
+      "summary" : "239 words, 29 sentences, 8 pages and 13 lessons. Finnish keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 12901,
+      "file" : "fr.json",
+      "id" : "fr",
+      "name" : "French",
+      "nativeName" : "Français",
+      "summary" : "250 words, 28 sentences, 8 pages and 13 lessons. French keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 22204,
+      "file" : "ka.json",
+      "id" : "ka",
+      "name" : "Georgian",
+      "nativeName" : "ქართული",
+      "summary" : "223 words, 28 sentences, 8 pages and 13 lessons. Georgian – QWERTY keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 15070,
+      "file" : "de.json",
+      "id" : "de",
+      "name" : "German",
+      "nativeName" : "Deutsch",
+      "summary" : "240 words, 28 sentences, 8 pages and 13 lessons. German and Swiss German keyboards.",
+      "version" : 1
+    },
+    {
+      "bytes" : 17581,
+      "file" : "el.json",
+      "id" : "el",
+      "name" : "Greek",
+      "nativeName" : "Ελληνικά",
+      "summary" : "249 words, 28 sentences, 8 pages and 13 lessons. Greek keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11225,
+      "file" : "haw.json",
+      "id" : "haw",
+      "name" : "Hawaiian",
+      "nativeName" : "ʻŌlelo Hawaiʻi",
+      "summary" : "240 words, 27 sentences, 8 pages and 13 lessons. Hawaiian keyboard.",
+      "version" : 1
+    },
+    {
       "bytes" : 20545,
       "file" : "he.json",
       "id" : "he",
       "name" : "Hebrew",
       "nativeName" : "עברית",
       "summary" : "Hebrew words, sentences, pages and 13 lessons. Standard and Mac QWERTY keyboards.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11683,
+      "file" : "hu.json",
+      "id" : "hu",
+      "name" : "Hungarian",
+      "nativeName" : "Magyar",
+      "summary" : "250 words, 28 sentences, 8 pages and 12 lessons. Hungarian keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 12412,
+      "file" : "is.json",
+      "id" : "is",
+      "name" : "Icelandic",
+      "nativeName" : "Íslenska",
+      "summary" : "244 words, 29 sentences, 8 pages and 13 lessons. Icelandic keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11360,
+      "file" : "id.json",
+      "id" : "id",
+      "name" : "Indonesian",
+      "nativeName" : "Bahasa Indonesia",
+      "summary" : "245 words, 27 sentences, 8 pages and 13 lessons. ABC keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 12079,
+      "file" : "ga.json",
+      "id" : "ga",
+      "name" : "Irish",
+      "nativeName" : "Gaeilge",
+      "summary" : "233 words, 28 sentences, 8 pages and 13 lessons. Irish keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11700,
+      "file" : "it.json",
+      "id" : "it",
+      "name" : "Italian",
+      "nativeName" : "Italiano",
+      "summary" : "230 words, 28 sentences, 8 pages and 13 lessons. Italian keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 16236,
+      "file" : "kk.json",
+      "id" : "kk",
+      "name" : "Kazakh",
+      "nativeName" : "Қазақша",
+      "summary" : "244 words, 28 sentences, 8 pages and 12 lessons. Kazakh keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11716,
+      "file" : "la.json",
+      "id" : "la",
+      "name" : "Latin",
+      "nativeName" : "Latina",
+      "summary" : "250 words, 28 sentences, 8 pages and 13 lessons. ABC keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11897,
+      "file" : "lv.json",
+      "id" : "lv",
+      "name" : "Latvian",
+      "nativeName" : "Latviešu",
+      "summary" : "241 words, 28 sentences, 8 pages and 13 lessons. Latvian keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 10608,
+      "file" : "lt.json",
+      "id" : "lt",
+      "name" : "Lithuanian",
+      "nativeName" : "Lietuvių",
+      "summary" : "246 words, 28 sentences, 8 pages and 12 lessons. Lithuanian keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 16306,
+      "file" : "mk.json",
+      "id" : "mk",
+      "name" : "Macedonian",
+      "nativeName" : "Македонски",
+      "summary" : "249 words, 28 sentences, 8 pages and 13 lessons. Macedonian keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11557,
+      "file" : "ms.json",
+      "id" : "ms",
+      "name" : "Malay",
+      "nativeName" : "Bahasa Melayu",
+      "summary" : "247 words, 27 sentences, 8 pages and 13 lessons. ABC keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 16302,
+      "file" : "mt.json",
+      "id" : "mt",
+      "name" : "Maltese",
+      "nativeName" : "Malti",
+      "summary" : "232 words, 28 sentences, 8 pages and 13 lessons. Maltese keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 16358,
+      "file" : "mn.json",
+      "id" : "mn",
+      "name" : "Mongolian",
+      "nativeName" : "Монгол",
+      "summary" : "234 words, 28 sentences, 8 pages and 13 lessons. Mongolian keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11020,
+      "file" : "mi.json",
+      "id" : "mi",
+      "name" : "Māori",
+      "nativeName" : "Te Reo Māori",
+      "summary" : "249 words, 27 sentences, 8 pages and 13 lessons. Māori keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11413,
+      "file" : "nb.json",
+      "id" : "nb",
+      "name" : "Norwegian (Bokmål)",
+      "nativeName" : "Norsk",
+      "summary" : "248 words, 29 sentences, 8 pages and 13 lessons. Norwegian keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 16166,
+      "file" : "fa.json",
+      "id" : "fa",
+      "name" : "Persian",
+      "nativeName" : "فارسی",
+      "summary" : "235 words, 28 sentences, 8 pages and 13 lessons. Persian – ISIRI 2901 keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11653,
+      "file" : "pl.json",
+      "id" : "pl",
+      "name" : "Polish",
+      "nativeName" : "Polski",
+      "summary" : "250 words, 28 sentences, 8 pages and 13 lessons. Polish Pro keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 15190,
+      "file" : "pt.json",
+      "id" : "pt",
+      "name" : "Portuguese",
+      "nativeName" : "Português",
+      "summary" : "240 words, 28 sentences, 8 pages and 13 lessons. Portuguese and Brazilian (ABNT2) keyboards.",
+      "version" : 1
+    },
+    {
+      "bytes" : 14472,
+      "file" : "ro.json",
+      "id" : "ro",
+      "name" : "Romanian",
+      "nativeName" : "Română",
+      "summary" : "237 words, 28 sentences, 8 pages and 13 lessons. Romanian – Standard keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 17086,
+      "file" : "ru.json",
+      "id" : "ru",
+      "name" : "Russian",
+      "nativeName" : "Русский",
+      "summary" : "239 words, 28 sentences, 8 pages and 13 lessons. Russian – PC keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 16056,
+      "file" : "sr.json",
+      "id" : "sr",
+      "name" : "Serbian",
+      "nativeName" : "Српски",
+      "summary" : "249 words, 29 sentences, 8 pages and 13 lessons. Serbian keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11970,
+      "file" : "sk.json",
+      "id" : "sk",
+      "name" : "Slovak",
+      "nativeName" : "Slovenčina",
+      "summary" : "250 words, 28 sentences, 8 pages and 13 lessons. Slovak keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11368,
+      "file" : "sl.json",
+      "id" : "sl",
+      "name" : "Slovenian",
+      "nativeName" : "Slovenščina",
+      "summary" : "250 words, 28 sentences, 8 pages and 13 lessons. Slovenian keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 15377,
+      "file" : "es.json",
+      "id" : "es",
+      "name" : "Spanish",
+      "nativeName" : "Español",
+      "summary" : "240 words, 28 sentences, 8 pages and 13 lessons. Spanish and Latin American keyboards.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11208,
+      "file" : "sw.json",
+      "id" : "sw",
+      "name" : "Swahili",
+      "nativeName" : "Kiswahili",
+      "summary" : "246 words, 27 sentences, 8 pages and 13 lessons. ABC keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11707,
+      "file" : "sv.json",
+      "id" : "sv",
+      "name" : "Swedish",
+      "nativeName" : "Svenska",
+      "summary" : "243 words, 29 sentences, 8 pages and 13 lessons. Swedish keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 11544,
+      "file" : "tr.json",
+      "id" : "tr",
+      "name" : "Turkish",
+      "nativeName" : "Türkçe",
+      "summary" : "226 words, 28 sentences, 8 pages and 13 lessons. Turkish Q keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 16936,
+      "file" : "uk.json",
+      "id" : "uk",
+      "name" : "Ukrainian",
+      "nativeName" : "Українська",
+      "summary" : "237 words, 28 sentences, 8 pages and 13 lessons. Ukrainian – PC keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 16846,
+      "file" : "ur.json",
+      "id" : "ur",
+      "name" : "Urdu",
+      "nativeName" : "اردو",
+      "summary" : "221 words, 28 sentences, 8 pages and 13 lessons. Urdu keyboard.",
+      "version" : 1
+    },
+    {
+      "bytes" : 16153,
+      "file" : "cy.json",
+      "id" : "cy",
+      "name" : "Welsh",
+      "nativeName" : "Cymraeg",
+      "summary" : "250 words, 28 sentences, 8 pages and 13 lessons. Welsh keyboard.",
       "version" : 1
     }
   ],
