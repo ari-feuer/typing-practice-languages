@@ -1,0 +1,23 @@
+{
+ "version": 1,
+ "languages": [
+  {
+   "id": "he",
+   "name": "Hebrew",
+   "nativeName": "עברית",
+   "version": 1,
+   "file": "he.json",
+   "bytes": 20545,
+   "summary": "Hebrew words, sentences, pages and 13 lessons. Standard and Mac QWERTY keyboards."
+  },
+  {
+   "id": "arc",
+   "name": "Aramaic",
+   "nativeName": "ארמית",
+   "version": 1,
+   "file": "arc.json",
+   "bytes": 15552,
+   "summary": "Gemara phrases and words, with Hebrew keyboard lessons."
+  }
+ ]
+}
